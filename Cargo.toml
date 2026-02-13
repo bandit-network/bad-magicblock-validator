@@ -62,7 +62,7 @@ expiring-hashmap = { path = "./utils/expiring-hashmap" }
 conjunto-transwise = { git = "https://github.com/magicblock-labs/conjunto.git", rev = "bf82b45" }
 console-subscriber = "0.2.0"
 isocountry = "0.3.2"
-crossbeam-channel = "0.5.11"
+crossbeam-channel = "0.5.15"
 enum-iterator = "1.5.0"
 env_logger = "0.11.2"
 magic-domain-program = { git = "https://github.com/magicblock-labs/magic-domain-program.git", rev = "eba7644", default-features = false}
